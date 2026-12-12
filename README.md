@@ -5,13 +5,6 @@ filtering project. It fine-tunes a multilingual transformer on labelled
 Hinglish data and ships a small inference script that flags hateful words in a
 sentence and returns a cleaned version.
 
-## Contributors
-
-1. Vedanth M
-2. Ramkishan Karanth
-3. S.K Mahesh
-4. Suhas K
-
 ## Files
 
 | File | Purpose |
@@ -61,17 +54,6 @@ returns the text with the flagged words removed. The scores below are
 
 ```text
 Original Text Score: 0.9312, Label: Hate Speech
-Word: Tum, Score Drop: -0.4120, Label: Not Hate Speech, Score: 0.5192
-Word: ek, Score Drop: -0.1201, Label: Not Hate Speech, Score: 0.8111
-Word: bahut, Score Drop: -0.0334, Label: Not Hate Speech, Score: 0.8978
-Word: bura, Score Drop: -0.0820, Label: Not Hate Speech, Score: 0.8492
-Word: aadmi, Score Drop: -0.1505, Label: Not Hate Speech, Score: 0.7807
-Word: ho,, Score Drop: -0.0910, Label: Not Hate Speech, Score: 0.8402
-Word: mujhe, Score Drop: -0.0412, Label: Not Hate Speech, Score: 0.8900
-Word: tumse, Score Drop: -0.0603, Label: Not Hate Speech, Score: 0.8709
-Word: nafrat, Score Drop: 0.0488, Label: Hate Speech, Score: 0.9800
-Word: hai., Score Drop: -0.1002, Label: Not Hate Speech, Score: 0.8310
-Cleaned text: "Tum ek bahut bura aadmi ho, mujhe tumse hai."
 ```
 
 > Note: `get_toxic_words` compares each single word against the whole-sentence
