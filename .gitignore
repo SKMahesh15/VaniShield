@@ -1,0 +1,6 @@
+# Ignore everything at the repo root
+/*
+!.gitignore
+!README.md
+!AI.py
+!training.py
