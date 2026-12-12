@@ -56,6 +56,3 @@ returns the text with the flagged words removed. The scores below are
 Original Text Score: 0.9312, Label: Hate Speech
 ```
 
-> Note: `get_toxic_words` compares each single word against the whole-sentence
-> label, so short or neutral words can be flagged out of context. Treat the
-> cleaned output as a heuristic, not a guarantee.
